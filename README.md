@@ -11,6 +11,6 @@ Sistema de pontos de fidelidade
 
 A aplicação foi desenvolvidade em .net core 2.2 e utiliza o EF Core, utilizando visual studio 2019.
 
-# Referente a estrutura, foi feita da maneira mais simple possivel, pois não se trata de um dominio complexo, sendo assim não achei necessário implentar uma unitofwork para gerenciar as transações de BD tão pouco CQRS que aplicaria uma complexidade maior ao código.
+*Referente a estrutura, foi feita da maneira mais simple possivel, pois não se trata de um dominio complexo, sendo assim não achei necessário implentar uma unitofwork para gerenciar as transações de BD tão pouco CQRS que aplicaria uma complexidade maior ao código.*
 
 
