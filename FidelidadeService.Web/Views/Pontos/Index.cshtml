@@ -1,0 +1,40 @@
+﻿@model IEnumerable<FidelidadeService.Domain.Entities.Saldo>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Consulta Local</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Cliente)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SaldoPontos)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SaldoReais)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Cliente)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SaldoPontos)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.SaldoReais)
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

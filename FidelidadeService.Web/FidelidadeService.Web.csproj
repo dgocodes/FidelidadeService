@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp2.2</TargetFramework>
+    <AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Microsoft.AspNetCore.Razor.Design" Version="2.2.0" PrivateAssets="All" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="2.2.3" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\FidelidadeService.CrossCutting\FidelidadeService.CrossCutting.csproj" />
+    <ProjectReference Include="..\FidelidadeService.Data\FidelidadeService.Data.csproj" />
+    <ProjectReference Include="..\FidelidadeService.Domain\FidelidadeService.Domain.csproj" />
+    <ProjectReference Include="..\FidelidadeService.Service\FidelidadeService.Service.csproj" />
+  </ItemGroup>
+
+</Project>
