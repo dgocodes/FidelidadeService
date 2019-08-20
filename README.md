@@ -9,8 +9,8 @@ Sistema de pontos de fidelidade
 
 3 - Após a execução do comando acima a aplicação está pronta pra ser executada.
 
-A aplicação foi desenvolvidade em .net core 2.2 e utiliza o EF Core, utilizando visual studio 2019.
+A aplicação foi desenvolvida no visual studio 2019, utilizando.net core 2.2 e EF Core,  fluent validation foi utilizado para implemtar validações de dominio.
 
-*Referente a estrutura, foi feita da maneira mais simple possivel, pois não se trata de um dominio complexo, sendo assim não achei necessário implentar uma unitofwork para gerenciar as transações de BD tão pouco CQRS que aplicaria uma complexidade maior ao código.*
+*Referente a estrutura, foi feita da maneira mais simples possivel, pois não se trata de um dominio complexo, sendo assim vi senti a necessidade de implentar o design unitofwork para gerenciar as transações de BD tão pouco CQRS que aplicaria uma complexidade maior ao código.*
 
 
